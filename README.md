@@ -22,7 +22,7 @@ can we count those conversions first, and know the answer before quantizing?
 
 ## Project structure
 
-Only `export.py` is written so far; the other files are planned.
+Only `export.py` and `quantize.py` are written so far; the other files are planned.
 
 ```
 QuantScope/
