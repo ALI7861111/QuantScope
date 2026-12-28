@@ -19,3 +19,26 @@ The whole idea in five steps:
 QuantScope’s question: 
 
 can we count those conversions first, and know the answer before quantizing?
+
+## Project structure
+
+Only `export.py` is written so far; the other files are planned.
+
+```
+QuantScope/
+├── pyproject.toml          makes `quantscope` a command
+├── src/quantscope/
+│   ├── __init__.py
+│   ├── export.py           PyTorch model → FP32 ONNX
+│   ├── quantize.py         FP32 ONNX → INT8 ONNX
+│   ├── explain.py          count conversions, name the blockers
+│   ├── bench.py            time FP32 against INT8
+│   ├── profile.py          time per operator
+│   ├── data.py             calibration and test images
+│   └── cli.py              run / explain / profile commands
+├── tests/
+├── scripts/plot.py         draws the final figure
+├── models/                 exported ONNX files
+├── results/results.csv     measurements
+└── LITERATURE.md           prior work
+```
